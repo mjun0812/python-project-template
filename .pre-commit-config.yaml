@@ -1,12 +1,12 @@
 repos:
   - repo: https://github.com/astral-sh/uv-pre-commit
     # uv version.
-    rev: 0.13.10
+    rev: 0.13.15
     hooks:
       - id: uv-lock
   - repo: https://github.com/astral-sh/ruff-pre-commit
     # Ruff version.
-    rev: v0.17.6
+    rev: v0.17.7
     hooks:
       # Run the linter.
       - id: ruff-check
@@ -15,7 +15,7 @@ repos:
       - id: ruff-format
   - repo: https://github.com/astral-sh/ty-pre-commit
     # ty version.
-    rev: v0.0.112
+    rev: v1.4.0
     hooks:
       # Run the type checker.
       - id: ty
